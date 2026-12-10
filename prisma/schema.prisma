@@ -1,0 +1,56 @@
+// Navira International School — data model
+// Docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum EnquiryStatus {
+  NEW
+  CONTACTED
+  VISIT_SCHEDULED
+  APPLIED
+  CLOSED
+}
+
+/// An admission enquiry submitted through the website.
+model Enquiry {
+  id           String        @id @default(cuid())
+  /// Human-friendly reference shared with the family, e.g. NAV-7K2Q9D.
+  reference    String        @unique
+  parentName   String
+  email        String
+  phone        String
+  childName    String
+  childDob     DateTime      @db.Date
+  /// Slug of the academic stage (see src/content/academics.ts).
+  stage        String
+  academicYear String
+  message      String?
+  status       EnquiryStatus @default(NEW)
+  source       String        @default("website")
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  @@index([createdAt])
+  @@index([status])
+}
+
+/// A general message sent through the contact page.
+model ContactMessage {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  phone     String?
+  topic     String
+  message   String
+  handled   Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}

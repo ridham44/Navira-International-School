@@ -1,0 +1,273 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ------------------------------------------------------------------
+   NAVIRA design tokens
+   Brand palette is fixed; everything else derives from it.
+------------------------------------------------------------------- */
+@theme {
+  /* Brand */
+  --color-midnight: #071b3a;
+  --color-navy: #0a1930;
+  --color-royal: #1769d2;
+  --color-cyan: #24c9e8;
+  --color-gold: #d6ae62;
+  --color-gold-soft: #ead4a4;
+  --color-gold-deep: #94702c; /* gold for text on light backgrounds (AA) */
+  --color-ivory: #f8fafd;
+  --color-ink: #17243a;
+  --color-mist: #e9eef6;
+  --color-haze: #5b6b84; /* secondary text on light */
+
+  /* Type */
+  --font-display: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sanskrit: var(--font-devanagari), var(--font-inter), sans-serif;
+
+  --text-display: clamp(3rem, 1.2rem + 6.4vw, 7.75rem);
+  --text-display--line-height: 0.94;
+  --text-display--letter-spacing: -0.045em;
+  --text-headline: clamp(2.25rem, 1.35rem + 3.2vw, 4.5rem);
+  --text-headline--line-height: 1.02;
+  --text-headline--letter-spacing: -0.035em;
+  --text-title: clamp(1.5rem, 1.2rem + 1.1vw, 2.25rem);
+  --text-title--line-height: 1.12;
+  --text-title--letter-spacing: -0.02em;
+  --text-lede: clamp(1.0625rem, 1rem + 0.35vw, 1.3125rem);
+  --text-lede--line-height: 1.6;
+  --text-eyebrow: 0.75rem;
+  --text-eyebrow--line-height: 1;
+  --text-eyebrow--letter-spacing: 0.22em;
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 1.3;
+
+  --ease-orbit: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out-soft: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --animate-orbit-spin: orbit-spin 60s linear infinite;
+  --animate-orbit-spin-reverse: orbit-spin 90s linear infinite reverse;
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-twinkle: twinkle 4s ease-in-out infinite;
+  --animate-scroll-cue: scroll-cue 2.2s var(--ease-in-out-soft) infinite;
+  --animate-page-enter: page-enter 0.7s var(--ease-orbit) both;
+
+  @keyframes page-enter {
+    from {
+      opacity: 0.001;
+      transform: translateY(12px);
+    }
+  }
+
+  @keyframes orbit-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes twinkle {
+    0%,
+    100% {
+      opacity: 0.25;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+  @keyframes scroll-cue {
+    0% {
+      transform: translateY(-100%);
+    }
+    60%,
+    100% {
+      transform: translateY(220%);
+    }
+  }
+}
+
+/* shadcn semantic tokens mapped onto the brand */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-display);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #17243a;
+  --card: #ffffff;
+  --card-foreground: #17243a;
+  --popover: #ffffff;
+  --popover-foreground: #17243a;
+  --primary: #071b3a;
+  --primary-foreground: #f8fafd;
+  --secondary: #e9eef6;
+  --secondary-foreground: #071b3a;
+  --muted: #f1f4f9;
+  --muted-foreground: #5b6b84;
+  --accent: #eaf2fd;
+  --accent-foreground: #071b3a;
+  --destructive: #c2362b;
+  --border: rgb(7 27 58 / 0.1);
+  --input: rgb(7 27 58 / 0.16);
+  --ring: #1769d2;
+  --radius: 0.75rem;
+  --header-h: 5rem;
+  /* Full header height incl. the desktop utility bar */
+  --header-total: 5rem;
+}
+
+@media (min-width: 80rem) {
+  :root {
+    --header-total: 7.25rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--header-h) + 1rem);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-gold-soft);
+    color: var(--color-midnight);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-royal);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-x {
+    width: 100%;
+    max-width: 88rem;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 3rem);
+  }
+  .bleed-x {
+    /* Aligns a full-bleed scroller's first item with the page container. */
+    padding-inline: max(clamp(1.25rem, 4vw, 3rem), calc((100vw - 88rem) / 2 + clamp(1.25rem, 4vw, 3rem)));
+    scroll-padding-inline: max(clamp(1.25rem, 4vw, 3rem), calc((100vw - 88rem) / 2 + clamp(1.25rem, 4vw, 3rem)));
+  }
+  .section-y {
+    padding-block: clamp(5rem, 10vw, 9.5rem);
+  }
+  .eyebrow {
+    font-family: var(--font-display);
+    font-size: var(--text-eyebrow);
+    letter-spacing: var(--text-eyebrow--letter-spacing);
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  .text-gold-gradient {
+    background: linear-gradient(100deg, #b88d3e 0%, #d6ae62 35%, #f0d9a6 55%, #d6ae62 75%, #a07a33 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hairline {
+    background: linear-gradient(90deg, transparent, rgb(214 174 98 / 0.6), transparent);
+    height: 1px;
+  }
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.06;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .starfield {
+    background-image:
+      radial-gradient(1px 1px at 12% 18%, rgb(255 255 255 / 0.7), transparent 60%),
+      radial-gradient(1px 1px at 72% 12%, rgb(255 255 255 / 0.55), transparent 60%),
+      radial-gradient(1.5px 1.5px at 38% 64%, rgb(234 212 164 / 0.7), transparent 60%),
+      radial-gradient(1px 1px at 86% 58%, rgb(255 255 255 / 0.5), transparent 60%),
+      radial-gradient(1px 1px at 22% 84%, rgb(255 255 255 / 0.45), transparent 60%),
+      radial-gradient(1.5px 1.5px at 58% 34%, rgb(36 201 232 / 0.55), transparent 60%),
+      radial-gradient(1px 1px at 94% 88%, rgb(255 255 255 / 0.4), transparent 60%),
+      radial-gradient(1px 1px at 6% 46%, rgb(234 212 164 / 0.5), transparent 60%);
+    background-size: 520px 520px;
+  }
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.45s var(--ease-orbit);
+  }
+  .link-underline:hover,
+  .link-underline:focus-visible {
+    background-size: 100% 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
