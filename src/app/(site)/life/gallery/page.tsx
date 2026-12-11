@@ -12,24 +12,25 @@ export const metadata: Metadata = {
 };
 
 const items: GalleryItem[] = [
-  { image: "heroStudents", title: "Focused minds", category: "Academics" },
-  { image: "diwali", title: "Festival of lights", category: "Celebrations" },
+  { image: "classroom", title: "Hands up", category: "Academics" },
+  { image: "diwaliKids", title: "Festival of lights", category: "Celebrations" },
+  { image: "heroStudents", title: "Ready to learn", category: "Community" },
   { image: "sportsMatch", title: "Match day", category: "Sports" },
   { image: "dance", title: "Bharatanatyam", category: "Arts" },
-  { image: "robotics", title: "Robotics lab", category: "Innovation" },
-  { image: "classroom", title: "Morning class", category: "Academics" },
+  { image: "stagePreprimary", title: "The pink tower", category: "Early Years" },
+  { image: "robotics", title: "Competition build", category: "Innovation" },
   { image: "holi", title: "Colours of Holi", category: "Celebrations" },
-  { image: "artHands", title: "Hands in paint", category: "Arts" },
-  { image: "heroGroup", title: "Friends", category: "Community" },
-  { image: "scienceLab", title: "Under the microscope", category: "Academics" },
-  { image: "sportsFootball", title: "Golden hour on the field", category: "Sports" },
+  { image: "painting", title: "At the easel", category: "Arts" },
+  { image: "friendship", title: "Friends", category: "Community" },
+  { image: "scienceKids", title: "Little scientists", category: "Academics" },
+  { image: "basketball", title: "Team spirit", category: "Sports" },
   { image: "danceTroupe", title: "Dance ensemble", category: "Arts" },
+  { image: "stageToddler", title: "First discoveries", category: "Early Years" },
+  { image: "libraryReading", title: "Lost in a book", category: "Academics" },
+  { image: "musicEnsemble", title: "Strings", category: "Arts" },
   { image: "innovation", title: "Coding robots", category: "Innovation" },
-  { image: "diyasRow", title: "A row of diyas", category: "Celebrations" },
-  { image: "music", title: "First notes", category: "Arts" },
-  { image: "stageToddler", title: "Building blocks", category: "Early Years" },
-  { image: "uniformGirl", title: "Ready to learn", category: "Community" },
-  { image: "creativeCeramics", title: "Clay studio", category: "Arts" },
+  { image: "exhibition", title: "Proud artists", category: "Arts" },
+  { image: "athletics", title: "On the track", category: "Sports" },
 ];
 
 export default function GalleryPage() {
@@ -53,7 +54,7 @@ export default function GalleryPage() {
         <LinkCards
           links={[
             { label: "Events & Celebrations", href: "/life/events", body: "The year at a glance.", image: "diwali" },
-            { label: "News & Updates", href: "/news", body: "Stories and announcements.", image: "stagePreprimary" },
+            { label: "News & Updates", href: "/news", body: "Stories and announcements.", image: "montessoriPractical" },
           ]}
         />
       </Section>

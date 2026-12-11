@@ -19,7 +19,7 @@ export default function SportsPage() {
         lede: "Sport teaches what classrooms cannot always reach — resilience, teamwork, discipline and the joy of moving well.",
         crumbs: [{ label: "Beyond Academics", href: "/beyond-academics" }, { label: "Sports & Activities" }],
         hero: "sportsMatch",
-        heroSecondary: "sportsFootball",
+        heroSecondary: "basketball",
         story: {
           eyebrow: "Why sport matters",
           title: "Every child plays. Every child belongs.",
@@ -31,10 +31,10 @@ export default function SportsPage() {
         },
         programmeTitle: "Sports for every interest.",
         programme: sportsProgramme,
-        gallery: ["sportsMatch", "sportsFootball", "safetyWalk"],
+        gallery: ["athletics", "yoga", "safetyWalk"],
         related: [
-          { label: "Arts & Culture", href: "/beyond-academics/arts-culture", body: "Music, dance, art and heritage.", image: "dance" },
-          { label: "Technology & Innovation", href: "/beyond-academics/technology-innovation", body: "Coding, robotics and design.", image: "robotics" },
+          { label: "Arts & Culture", href: "/beyond-academics/arts-culture", body: "Music, dance, art and heritage.", image: "danceTroupe" },
+          { label: "Technology & Innovation", href: "/beyond-academics/technology-innovation", body: "Coding, robotics and design.", image: "roboticsJunior" },
           { label: "Events & Celebrations", href: "/life/events", body: "The annual sports meet and more.", image: "holi" },
         ],
       }}

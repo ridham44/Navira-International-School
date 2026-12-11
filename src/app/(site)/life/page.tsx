@@ -34,12 +34,12 @@ export default function LifePage() {
         goldLine={1}
         lede="Friendships, firsts, festivals and hard-won goals — school life is the story children carry with them for the rest of their lives."
         crumbs={[{ label: "Life at Navira" }]}
-        image="heroGroup"
-        secondaryImage="diwali"
+        image="diwaliKids"
+        secondaryImage="holi"
       />
 
       <Section labelledBy="life-experience">
-        <SplitStory id="life-experience" eyebrow="The student experience" title="Known, challenged and cared for." image="uniformGirl">
+        <SplitStory id="life-experience" eyebrow="The student experience" title="Known, challenged and cared for." image="heroGroup">
           <p>
             A great day at school is more than good lessons. It is a friend saving you a seat, a teacher who notices
             when something is wrong, a performance you were nervous about — and nailed.
@@ -76,8 +76,8 @@ export default function LifePage() {
         <LinkCards
           links={[
             { label: "Events & Celebrations", href: "/life/events", body: "The year at a glance.", image: "diwali" },
-            { label: "Gallery", href: "/life/gallery", body: "Moments from classrooms, fields and stages.", image: "dance" },
-            { label: "News & Updates", href: "/news", body: "Announcements, stories and achievements.", image: "stagePreprimary" },
+            { label: "Gallery", href: "/life/gallery", body: "Moments from classrooms, fields and stages.", image: "exhibition" },
+            { label: "News & Updates", href: "/news", body: "Announcements, stories and achievements.", image: "libraryReading" },
           ]}
         />
       </Section>

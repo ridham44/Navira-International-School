@@ -133,11 +133,11 @@ export const activities: Activity[] = [
   { title: "Sports", tagline: "Teamwork, fitness and fair play", image: "sportsMatch", tone: "cyan", href: "/beyond-academics/sports" },
   { title: "Music", tagline: "Indian and Western, voice and instrument", image: "music", tone: "cyan", href: "/beyond-academics/arts-culture" },
   { title: "Dance", tagline: "Classical roots, contemporary expression", image: "dance", tone: "gold", href: "/beyond-academics/arts-culture" },
-  { title: "Art", tagline: "Paint, clay, craft and design", image: "artHands", tone: "gold", href: "/beyond-academics/arts-culture" },
+  { title: "Art", tagline: "Paint, clay, craft and design", image: "painting", tone: "gold", href: "/beyond-academics/arts-culture" },
   { title: "Robotics", tagline: "Build, code, test, repeat", image: "robotics", tone: "royal", href: "/beyond-academics/technology-innovation" },
   { title: "Innovation", tagline: "Ideas that solve real problems", image: "innovation", tone: "cyan", href: "/beyond-academics/technology-innovation" },
-  { title: "Cultural Celebrations", tagline: "Festivals that bring us together", image: "diwali", tone: "gold", href: "/life/events" },
-  { title: "Student Clubs", tagline: "Find your people, follow your passion", image: "heroGroup", tone: "royal", href: "/beyond-academics" },
+  { title: "Cultural Celebrations", tagline: "Festivals that bring us together", image: "diwaliKids", tone: "gold", href: "/life/events" },
+  { title: "Student Clubs", tagline: "Find your people, follow your passion", image: "publicSpeaking", tone: "royal", href: "/beyond-academics" },
 ];
 
 export const sportsProgramme = [
@@ -172,13 +172,13 @@ export const techProgramme = [
 /* ───────────── Life at Navira ───────────── */
 
 export const lifeMoments: { title: string; caption: string; image: MediaKey; category: string }[] = [
-  { title: "Festival of lights", caption: "Diwali diyas lit together by every class.", image: "diwali", category: "Celebrations" },
+  { title: "Festival of lights", caption: "Diwali diyas lit together by every class.", image: "diyaGirl", category: "Celebrations" },
   { title: "On the field", caption: "Every child plays. Every child belongs to a team.", image: "sportsFootball", category: "Sports" },
   { title: "On stage", caption: "Classical dance that carries centuries of story.", image: "dance", category: "Arts" },
-  { title: "In the lab", caption: "Questions tested, answers discovered.", image: "scienceLab", category: "Academics" },
-  { title: "Building together", caption: "Robotics teams designing their next idea.", image: "robotics", category: "Innovation" },
+  { title: "In the lab", caption: "Questions tested, answers discovered.", image: "scienceKids", category: "Academics" },
+  { title: "Building together", caption: "Robotics teams designing their next idea.", image: "roboticsJunior", category: "Innovation" },
   { title: "Colours of Holi", caption: "Spring arrives in every colour imaginable.", image: "holi", category: "Celebrations" },
-  { title: "Friendships", caption: "The people you grow up with.", image: "heroGroup", category: "Community" },
+  { title: "Friendships", caption: "The people you grow up with.", image: "friendship", category: "Community" },
   { title: "Quiet focus", caption: "Learning that happens one page at a time.", image: "classroomStudy", category: "Academics" },
   { title: "Little hands, big ideas", caption: "Art that starts with curiosity.", image: "artHands", category: "Arts" },
 ];
@@ -216,7 +216,7 @@ export const news: NewsItem[] = [
     dateLabel: "Educational article",
     excerpt:
       "Play is not a break from learning — for young children, it is learning. Here is how purposeful play builds language, numeracy and confidence.",
-    image: "stagePreprimary",
+    image: "montessoriPractical",
     sample: true,
     body: [
       "Children under six learn primarily through their senses and through play. When a child builds a tower, pours water or acts out a story, they are testing ideas, solving problems and practising language.",
@@ -245,7 +245,7 @@ export const news: NewsItem[] = [
     dateLabel: "Sample event",
     excerpt:
       "How we plan to celebrate Diwali — through rangoli, storytelling, diya painting and conversations about kindness and giving.",
-    image: "diwali",
+    image: "diyaGirl",
     sample: true,
     body: [
       "Festivals are living classrooms. Our Diwali celebrations are designed to combine joy with meaning — the stories behind the festival, the art of rangoli, and the values of generosity and light over darkness.",
@@ -273,7 +273,7 @@ export const news: NewsItem[] = [
     dateLabel: "Sample event",
     excerpt:
       "Our annual fair will showcase student-led experiments, models and prototypes. Details will be shared with families closer to the date.",
-    image: "robotics",
+    image: "scienceKids",
     sample: true,
     body: [
       "The Science & Innovation Fair gives every student a chance to ask a question and pursue it — then share what they discovered with the community.",

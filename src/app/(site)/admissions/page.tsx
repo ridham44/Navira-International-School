@@ -35,8 +35,8 @@ export default function AdmissionsPage() {
         goldLine={1}
         lede="A simple, personal admissions process. Tell us about your child, and our admissions team will guide you through every step."
         crumbs={[{ label: "Admissions" }]}
-        image="heroGroup"
-        secondaryImage="stagePreprimary"
+        image="friendship"
+        secondaryImage="stageToddler"
       >
         <div className="flex flex-wrap gap-3">
           <CtaLink href="#enquire">Start your enquiry</CtaLink>

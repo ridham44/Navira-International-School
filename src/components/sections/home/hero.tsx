@@ -141,8 +141,8 @@ export function HomeHero() {
     { scope },
   );
 
-  const photo = media.heroStudents;
-  const moon = media.heroGroup;
+  const photo = media.heroMain;
+  const moon = media.heroMoon;
 
   return (
     <section
@@ -253,7 +253,7 @@ export function HomeHero() {
 
             <div
               data-hero-chip
-              className="absolute top-[18%] -right-[8%] z-30 flex items-center gap-3 rounded-2xl border border-white/60 bg-white/70 px-4 py-3 shadow-[0_20px_50px_-25px_rgb(7_27_58/0.5)] backdrop-blur-md sm:-right-[14%]"
+              className="absolute top-[58%] -right-[8%] z-30 lg:top-[18%] flex items-center gap-3 rounded-2xl border border-white/60 bg-white/70 px-4 py-3 shadow-[0_20px_50px_-25px_rgb(7_27_58/0.5)] backdrop-blur-md sm:-right-[14%]"
             >
               <span className="grid size-9 place-items-center rounded-full bg-midnight text-gold">
                 <Sparkle className="size-3.5" />

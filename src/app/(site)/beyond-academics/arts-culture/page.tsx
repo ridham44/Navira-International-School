@@ -31,11 +31,11 @@ export default function ArtsCulturePage() {
         },
         programmeTitle: "Many ways to create.",
         programme: artsProgramme,
-        gallery: ["artHands", "danceTroupe", "music"],
+        gallery: ["musicEnsemble", "exhibition", "creativeCeramics"],
         related: [
           { label: "Sports & Activities", href: "/beyond-academics/sports", body: "Teamwork, fitness and fair play.", image: "sportsFootball" },
-          { label: "Events & Celebrations", href: "/life/events", body: "Festivals through the year.", image: "diwali" },
-          { label: "Gallery", href: "/life/gallery", body: "Moments from school life.", image: "holi" },
+          { label: "Events & Celebrations", href: "/life/events", body: "Festivals through the year.", image: "diwaliKids" },
+          { label: "Gallery", href: "/life/gallery", body: "Moments from school life.", image: "painting" },
         ],
       }}
     />

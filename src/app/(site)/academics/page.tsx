@@ -38,8 +38,8 @@ export default function AcademicsPage() {
         goldLine={1}
         lede="From a toddler's first discoveries to a graduate's final examinations, every stage at Navira is part of one connected philosophy of learning."
         crumbs={[{ label: "Academics" }]}
-        image="stagePrimary"
-        secondaryImage="stageToddler"
+        image="scienceKids"
+        secondaryImage="stagePreprimary"
       >
         <CtaLink href="/admissions">Enquire for admission</CtaLink>
       </PageHero>
@@ -104,8 +104,8 @@ export default function AcademicsPage() {
       <Section>
         <LinkCards
           links={[
-            { label: "Campus & Facilities", href: "/campus", body: "Where learning happens.", image: "library" },
-            { label: "Beyond Academics", href: "/beyond-academics", body: "Sport, arts, technology and culture.", image: "robotics" },
+            { label: "Campus & Facilities", href: "/campus", body: "Where learning happens.", image: "campusDining" },
+            { label: "Beyond Academics", href: "/beyond-academics", body: "Sport, arts, technology and culture.", image: "danceYoung" },
             { label: "Admission Process", href: "/admissions/process", body: "How to begin your child's journey.", image: "classroom" },
           ]}
         />
