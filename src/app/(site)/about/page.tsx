@@ -44,8 +44,8 @@ export default function AboutPage() {
         goldLine={1}
         lede="Navira International School is envisioned as a place where Indian values and modern education meet — where children are grounded in who they are, and free to explore who they could become."
         crumbs={[{ label: "About Navira" }]}
-        image="classroom"
-        secondaryImage="heroGroup"
+        image="campusExterior"
+        secondaryImage="uniformGirl"
       >
         <div className="flex flex-wrap gap-3">
           <CtaLink href="/about/vision-mission">Vision & Mission</CtaLink>
@@ -137,7 +137,7 @@ export default function AboutPage() {
       <Section tone="ivory">
         <LinkCards
           links={[
-            { label: "Vision & Mission", href: "/about/vision-mission", body: "The purpose and promises that guide us.", image: "uniformGirl" },
+            { label: "Vision & Mission", href: "/about/vision-mission", body: "The purpose and promises that guide us.", image: "libraryReading" },
             { label: "Leadership", href: "/about/leadership", body: "How Navira is led and governed.", image: "seniorStudy" },
             { label: "Academics", href: "/academics", body: "Six stages, one continuous journey.", image: "stagePrimary" },
           ]}

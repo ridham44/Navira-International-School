@@ -61,7 +61,7 @@ export const stages: Stage[] = [
     band: "Nursery · LKG · UKG",
     ages: "Approx. 3 – 6 years",
     image: "stagePreprimary",
-    secondaryImage: "creativeCeramics",
+    secondaryImage: "montessoriPractical",
     accent: "cyan",
     headline: "Where play grows into purposeful learning.",
     intro:
@@ -125,7 +125,7 @@ export const stages: Stage[] = [
     band: "Grades 6 – 8",
     ages: "Approx. 11 – 14 years",
     image: "stageMiddle",
-    secondaryImage: "robotics",
+    secondaryImage: "roboticsJunior",
     accent: "cyan",
     headline: "Questions get bigger. So do the possibilities.",
     intro:

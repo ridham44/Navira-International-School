@@ -87,7 +87,7 @@ export default function EventsPage() {
       <Section>
         <LinkCards
           links={[
-            { label: "Gallery", href: "/life/gallery", body: "Moments from school life.", image: "holi" },
+            { label: "Gallery", href: "/life/gallery", body: "Moments from school life.", image: "friendship" },
             { label: "Arts & Culture", href: "/beyond-academics/arts-culture", body: "Music, dance and heritage.", image: "dance" },
             { label: "News & Updates", href: "/news", body: "Announcements and stories.", image: "diyasRow" },
           ]}

@@ -23,7 +23,7 @@ export default function TechnologyPage() {
         story: {
           eyebrow: "Future-ready learning",
           title: "From curiosity to prototype.",
-          image: "stageMiddle",
+          image: "roboticsJunior",
           paragraphs: [
             "Computational thinking begins in the early years with games and patterns, grows into block-based coding and robotics, and matures into real programming and design projects in the senior years.",
             "Innovation challenges, science fairs and maker projects teach students to identify real problems, design solutions, test them and improve them.",
@@ -31,10 +31,10 @@ export default function TechnologyPage() {
         },
         programmeTitle: "Skills for a changing world.",
         programme: techProgramme,
-        gallery: ["innovation", "computerLab", "stageMiddle"],
+        gallery: ["computerLab", "stageSecondary", "scienceKids"],
         related: [
           { label: "Middle School", href: "/academics/middle-school", body: "Where coding and design deepen.", image: "stageMiddle" },
-          { label: "Campus & Facilities", href: "/campus", body: "Labs and makerspaces.", image: "computerLab" },
+          { label: "Campus & Facilities", href: "/campus", body: "Labs and makerspaces.", image: "campusExterior" },
           { label: "Arts & Culture", href: "/beyond-academics/arts-culture", body: "Where design meets creativity.", image: "creativeCeramics" },
         ],
       }}

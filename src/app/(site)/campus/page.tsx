@@ -42,8 +42,8 @@ export default function CampusPage() {
         goldLine={1}
         lede="Light-filled classrooms, purposeful laboratories, calm reading spaces and open fields — a campus designed around how children learn, play and grow."
         crumbs={[{ label: "Campus & Facilities" }]}
-        image="library"
-        secondaryImage="scienceLab"
+        image="campusExterior"
+        secondaryImage="library"
       />
 
       <nav aria-label="Facilities on this page" className="sticky top-0 z-30 border-y border-midnight/8 bg-white/90 backdrop-blur-xl">
@@ -144,9 +144,9 @@ export default function CampusPage() {
         <div className="mt-20">
           <LinkCards
             links={[
-              { label: "Beyond Academics", href: "/beyond-academics", body: "Sport, arts, technology and culture.", image: "dance" },
-              { label: "Life at Navira", href: "/life", body: "Celebrations, events and everyday moments.", image: "diwali" },
-              { label: "Academics", href: "/academics", body: "Six stages, one continuous journey.", image: "stageMiddle" },
+              { label: "Beyond Academics", href: "/beyond-academics", body: "Sport, arts, technology and culture.", image: "basketball" },
+              { label: "Life at Navira", href: "/life", body: "Celebrations, events and everyday moments.", image: "diwaliKids" },
+              { label: "Academics", href: "/academics", body: "Six stages, one continuous journey.", image: "classroom" },
             ]}
           />
         </div>

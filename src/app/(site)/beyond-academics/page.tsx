@@ -63,8 +63,8 @@ export default function BeyondAcademicsPage() {
         goldLine={1}
         lede="Confidence, teamwork and identity grow on the field, on the stage and in the makerspace as much as in the classroom."
         crumbs={[{ label: "Beyond Academics" }]}
-        image="dance"
-        secondaryImage="robotics"
+        image="danceYoung"
+        secondaryImage="basketball"
       />
 
       <Section labelledBy="beyond-areas">
@@ -127,8 +127,8 @@ export default function BeyondAcademicsPage() {
         <LinkCards
           links={[
             { label: "Life at Navira", href: "/life", body: "Celebrations, events and everyday moments.", image: "holi" },
-            { label: "Campus & Facilities", href: "/campus", body: "Fields, studios and makerspaces.", image: "creativeRoom" },
-            { label: "Admissions", href: "/admissions", body: "Begin your child's journey.", image: "heroGroup" },
+            { label: "Campus & Facilities", href: "/campus", body: "Fields, studios and makerspaces.", image: "campusExterior" },
+            { label: "Admissions", href: "/admissions", body: "Begin your child's journey.", image: "uniformGirl" },
           ]}
         />
       </Section>

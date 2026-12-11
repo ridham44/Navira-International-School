@@ -27,7 +27,7 @@ export default function LeadershipPage() {
       />
 
       <Section labelledBy="leadership-philosophy">
-        <SplitStory id="leadership-philosophy" eyebrow="Our approach" title="Leadership that serves learning." image="primaryWriting" reverse>
+        <SplitStory id="leadership-philosophy" eyebrow="Our approach" title="Leadership that serves learning." image="creativeRoom" reverse>
           <p>
             At Navira, leadership exists to make great teaching and learning possible. That means clear direction,
             high expectations, and an open door for students, teachers and families.
